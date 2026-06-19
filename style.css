@@ -1,0 +1,128 @@
+/* ==========================================================================
+   ESTILO RETRO MMORPG (TIBIA STYLE)
+   ========================================================================== */
+
+/* Importamos una fuente pixelada clásica de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    background-color: #1a1a1a; /* Fondo gris oscuro como el cliente de Tibia */
+    color: #dfdfdf;           /* Texto blanco grisáceo antiguo */
+    font-family: 'Press Start 2P', monospace; /* Aplicamos la fuente pixelada */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+    /* Evita que los elementos pixelados se vean borrosos */
+    image-rendering: pixelated; 
+}
+
+/* El contenedor del juego (como una ventana del juego antiguo) */
+h2 {
+    font-size: 14px;
+    color: #f3a732; /* Dorado clásico de los menús de Tibia */
+    text-shadow: 2px 2px #000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* El cuadro de texto para ingresar el tiempo */
+input[type="text"] {
+    background-color: #2c2c2c;
+    border: 3px solid #5a5a5a; /* Borde gris de piedra */
+    color: #00ff00;            /* Texto verde brillante (como los mensajes de Tibia) */
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    padding: 10px;
+    text-align: center;
+    outline: none;
+    width: 220px;
+    box-shadow: inset 2px 2px #000;
+}
+
+/* El botón de lanzamiento */
+button {
+    background-color: #4a4a4a;
+    border: 3px solid;
+    border-color: #777 #333 #333 #777; /* Efecto 3D de botón viejo */
+    color: #dfdfdf;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    padding: 12px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px #000;
+}
+
+button:active {
+    border-color: #333 #777 #777 #333; /* Invierte el efecto 3D al hundirlo */
+    box-shadow: 1px 1px 0px #000;
+    transform: translate(2px, 2px);
+}
+
+/* El reloj de la cuenta regresiva */
+#pantallaReloj {
+    font-size: 48px;
+    color: #ff3333; /* Rojo alerta */
+    text-shadow: 3px 3px 0px #000;
+    margin: 30px 0;
+}
+
+/* El mensaje del Cohete */
+#cohete {
+    font-size: 16px;
+    color: #00ffff; /* Celeste mágico */
+    text-shadow: 2px 2px 0px #000;
+    text-align: center;
+    animation: parpadeo 0.5s infinite alternate; /* Animación retro */
+}
+
+/* Animación para que el mensaje final parpadee como un juego arcade */
+@keyframes parpadeo {
+    from { opacity: 1; }
+    to { opacity: 0.3; }
+}
+
+/* ==========================================================================
+   ESTILO DEL FOOTER (PLACA GRABADA ESTILO TIBIA)
+   ========================================================================== */
+
+footer {
+    margin-top: 40px;
+    font-size: 9px;            /* Texto pequeño de sistema */
+    color: #777777;            /* Gris opaco para el "hecho por" */
+    text-align: center;
+}
+
+footer a {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 8px 15px;
+    
+    /* Colores base: fondo gris mineral y texto dorado de Tibia */
+    background-color: #282828; 
+    color: #f3a732;            
+    
+    text-decoration: none;     /* Le quitamos la línea fea de subrayado azul */
+    font-size: 10px;
+    
+    /* El truco de la Placa: Bordes 3D invertidos para que parezca hundido */
+    border: 2px solid;
+    border-color: #111 #555 #555 #111; 
+    
+    /* Sombra interna para dar profundidad de grabado */
+    box-shadow: inset 2px 2px 0px #000; 
+    
+    transition: all 0.2s ease;
+}
+
+/* Efecto cuando pasas el mouse por encima (Hover) */
+footer a:hover {
+    color: #00ff00;            /* El nombre brilla en verde Tibia */
+    background-color: #333333; /* El metal se aclara un poco */
+    border-color: #00ff00;     /* El borde se ilumina */
+    box-shadow: 0px 0px 5px #00ff00; /* Destello pixelado */
+}
